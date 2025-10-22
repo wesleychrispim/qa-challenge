@@ -1,0 +1,1 @@
+I would automate this scenario on mobile using APPIUM with JS.
